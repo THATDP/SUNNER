@@ -1,0 +1,10 @@
+{
+  "name": "SUNNER",
+  "short_name": "SUNNER",
+  "description": "Plataforma social de conversas, salas e voz.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#141414",
+  "theme_color": "#141414",
+  "icons": [{ "src": "/logo.png", "sizes": "300x300", "type": "image/png", "purpose": "any" }]
+}
